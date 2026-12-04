@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-04T08:57:31.331Z",
+  "championId": "10145",
+  "riotSlug": "reksai",
+  "riotUrl": "https://wildrift.leagueoflegends.com/en-us/champions/reksai/",
+  "title": "REK'SAI",
+  "subtitle": "The Void Burrower",
+  "roles": [
+    "FIGHTER",
+    "TANK"
+  ],
+  "difficulty": {
+    "label": "Difficulty",
+    "maxValue": 3,
+    "name": "Low",
+    "value": 1
+  },
+  "mastheadVideoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/2033981b1c6b23ce8b6efd652f752ac5e206e172.mp4?accountingTag=WR",
+  "fullWidthImageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/76190b66cbd804a79bb1a709498b5af75f36a735-5120x480.png?accountingTag=WR",
+  "abilities": [
+    {
+      "description": "Rek’Sai’s basic attacks and ability hits generate Fury. When Burrowed, Rek’Sai consumes Fury over a few seconds to heal for a percentage of her maximum health.",
+      "iconUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3ae6f1965381a10ac662ad8152b39079cef51f7c-256x256.png?accountingTag=WR",
+      "label": "FURY OF THE XER’SAI",
+      "subtitle": "PASSIVE",
+      "videoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/43ee260ce2253fa7299e685f6d6dd2e9598db65f.mp4?accountingTag=WR"
+    },
+    {
+      "description": "For a brief period, Rek’Sai’s next attacks gain bonus attack speed and bonus physical damage. If Rek’Sai completes an attack, the duration is refreshed. \n\nWhile Burrowed: Rek’Sai fires a Void bolt in target direction that detonates on the first enemy hit, dealing magic damage to nearby enemies and revealing them for a few seconds. If this ability hits a champion, it generates Fury.",
+      "iconUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e6bca38be386e26546935576e7290078210c911-64x64.png?accountingTag=WR",
+      "label": "Queen’s Wrath / Prey Seeker",
+      "subtitle": "1",
+      "videoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/4d0cbf1ebfc9dfdc7c2d9ec9f259a2e55cc0ff61.mp4?accountingTag=WR"
+    },
+    {
+      "description": "Rek’Sai burrows into the ground, gaining new abilities and increased move speed. She cannot use basic attacks and her vision range is reduced, but she detects nearby enemies by a tremor sense, which shows their movement as rings on the ground.\n\nWhile Burrowed: Rek’Sai can activate the ability again to unburrow, knocking up and damaging nearby enemies.",
+      "iconUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/40d8ebcabd9243fb22b1c76020bebe9fd9bf7a5f-256x256.png?accountingTag=WR",
+      "label": "BURROW / UNBURROW",
+      "subtitle": "2",
+      "videoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/6931fb8fdb59911bb1a3ecec0925011b3032966d.mp4?accountingTag=WR"
+    },
+    {
+      "description": "Rek’Sai savagely bites a target, dealing physical damage by default, and true damage at max Fury. \n\nWhile Burrowed: Rek’Sai surges forward to create a long-lasting traversable tunnel that she can re-use as long as it remains.",
+      "iconUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d34176bb564b34df91e45cbc3074f8b3e739cc52-256x256.png?accountingTag=WR",
+      "label": "FURIOUS BITE / TUNNEL",
+      "subtitle": "3",
+      "videoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/c50161bcca4224513bba947e58aa1b30764ad496.mp4?accountingTag=WR"
+    },
+    {
+      "description": "Ult\nRek'Sai passively marks enemy champions she damages for a few seconds. Upon activating Void Rush, she vanishes deep into the ground and becomes untargetable. A moment later, she emerges near her prey, lunges, and slashes them, dealing physical damage along with a percentage of the target’s maximum health.",
+      "iconUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9310fb53e548ac80043d388c3ef6d07378f88456-64x64.png?accountingTag=WR",
+      "label": "VOID RUSH",
+      "subtitle": "ULTIMATE",
+      "videoUrl": "https://cmsassets.rgpub.io/sanity/files/dsfx7636/game_data_live/e921f0fbb29a7d4256970c759b9df3e5ac161b0c.mp4?accountingTag=WR"
+    }
+  ],
+  "skins": [
+    {
+      "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b02fcde4e205e37d88b9c60b699e0ce519837c80-1280x720.jpg?accountingTag=WR",
+      "label": "REK'SAI, THE VOID BURROWER",
+      "thumbnailUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b02fcde4e205e37d88b9c60b699e0ce519837c80-1280x720.jpg?accountingTag=WR"
+    },
+    {
+      "imageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/93a8e0210c0bb78eb15068b97d32dc9247096623-1280x720.jpg?accountingTag=WR",
+      "label": "ELDERWOOD REK'SAI",
+      "thumbnailUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/93a8e0210c0bb78eb15068b97d32dc9247096623-1280x720.jpg?accountingTag=WR"
+    }
+  ],
+  "publishDate": "2026-11-24T17:34:21Z",
+  "hash": "3a1f69a7cb7ac13c3a20dc7fdb0bac50471932f2a8868d287cb2d3654d1abef4"
+}

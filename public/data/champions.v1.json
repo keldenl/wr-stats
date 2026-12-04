@@ -1370,6 +1370,16 @@
       "riotSlug": "viktor",
       "riotUrl": "https://wildrift.leagueoflegends.com/en-us/champions/viktor"
     },
+    "10145": {
+      "alias": "leikesai",
+      "avatar": "data/avatars/10145.png",
+      "displayName": "Reksai",
+      "id": "10145",
+      "searchText": "reksai 虚空遁地兽 雷克塞 leikesai",
+      "title": "虚空遁地兽",
+      "riotSlug": "reksai",
+      "riotUrl": "https://wildrift.leagueoflegends.com/en-us/champions/reksai/"
+    },
     "10146": {
       "alias": "taliya",
       "avatar": "data/avatars/10146.png",
@@ -1431,7 +1441,7 @@
       "riotUrl": "https://wildrift.leagueoflegends.com/en-us/champions/norra"
     }
   },
-  "generatedAt": "2026-11-20T16:59:51.780Z",
-  "hash": "967a86c15544656996a524c108f833ee632b27ffa1a2eddd3cea6840d751e836",
+  "generatedAt": "2026-12-04T08:56:48.065Z",
+  "hash": "4b538d30f26b4c0df1e30fb385b42d636d66dd48a4d92a7e567fdf6059f5ec8b",
   "version": 1
 }

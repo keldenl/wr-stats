@@ -1507,6 +1507,17 @@
       "riotUrl": "https://wildrift.leagueoflegends.com/en-us/champions/viktor",
       "title": "VIKTOR"
     },
+    "10145": {
+      "cardImageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5ad3c37bdbc3d60c8b8c72d621734b999df59173-285x323.jpg?accountingTag=WR",
+      "championId": "10145",
+      "listEntryHash": "cccccdfbb5396a8e36bf656acfa7af71b81c307179634d845872d39f447486c6",
+      "pageHash": "3a1f69a7cb7ac13c3a20dc7fdb0bac50471932f2a8868d287cb2d3654d1abef4",
+      "pagePath": "data/champion-pages/reksai.v1.json",
+      "publishDate": "2026-11-24T17:34:21Z",
+      "riotSlug": "reksai",
+      "riotUrl": "https://wildrift.leagueoflegends.com/en-us/champions/reksai/",
+      "title": "REK'SAI"
+    },
     "10146": {
       "cardImageUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/18126e948c466734781770a100bbaecba8526702-285x323.jpg?accountingTag=WR",
       "championId": "10146",
@@ -1574,8 +1585,8 @@
       "title": "NORRA"
     }
   },
-  "listHash": "47168299b9279d3dd410dc087698023dc9e018017d163262c36a3c0a8bde8933",
+  "listHash": "322bf29ddef73a9a556a2984f8ac323f4d6f87b6cf249c537d4d48e873096b80",
   "sourceLocale": "en-us",
   "version": 1,
-  "generatedAt": "2026-11-20T17:00:32.145Z"
+  "generatedAt": "2026-12-04T08:57:31.331Z"
 }
