@@ -1,9 +1,24 @@
 {
   "championsPath": "data/champions.v1.json",
-  "generatedAt": "2026-12-25T06:20:47.920Z",
+  "generatedAt": "2026-12-26T06:07:37.406Z",
   "latestPath": "data/latest.v1.json",
-  "latestSnapshotId": "2026-12-25T06-20-47Z--stat-20261224--91ade8ff",
+  "latestSnapshotId": "2026-12-26T06-07-37Z--stat-20261225--7f574a0f",
   "snapshots": [
+    {
+      "fetchedAt": "2026-12-26T06:07:37.406Z",
+      "hash": "7f574a0f46c1bc52187c35341b73080e1e7b455ddf044c5a88aea61bbae46142",
+      "id": "2026-12-26T06-07-37Z--stat-20261225--7f574a0f",
+      "path": "data/snapshots/2026/12/2026-12-26T06-07-37Z--stat-20261225--7f574a0f.json",
+      "rowCount": 926,
+      "statDate": "20261225",
+      "tierKeys": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
     {
       "fetchedAt": "2026-12-25T06:20:47.920Z",
       "hash": "91ade8ffb518c48732fcf55189ae3a068b5985fc550d3c584acc40d77d97d4c0",
